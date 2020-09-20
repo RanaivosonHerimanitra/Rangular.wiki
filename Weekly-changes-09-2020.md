@@ -1,0 +1,1 @@
+* You now have the ability to add icon to your button by giving its name. See here: https://material.io/resources/icons/?icon=disabled_by_default&style=baseline for all possible icon's names.
